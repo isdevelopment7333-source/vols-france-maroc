@@ -1,0 +1,45 @@
+name: Mise à jour des vols
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # chaque jour à 5h17 UTC
+  workflow_dispatch:        # bouton « Run workflow » dans l'onglet Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maj-vols
+  cancel-in-progress: false
+
+jobs:
+  maj-vols:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Mettre à jour les prix (API Aviasales)
+        env:
+          AVIASALES_TOKEN: ${{ secrets.AVIASALES_TOKEN }}
+        run: python maj_vols.py
+
+      - name: Commit et push des JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bons-plans.json vols-prix.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "Mise à jour des vols du $(date -u +%d/%m/%Y)"
+            git push
+          fi
