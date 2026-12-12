@@ -1,0 +1,2 @@
+# maj_vols.py n'utilise que la bibliothèque standard de Python :
+# aucune dépendance externe à installer pour l'instant.
