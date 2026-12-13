@@ -1,27 +1,16 @@
 {
-  "maj": "12/12/2026",
+  "maj": "13/12/2026",
   "offres": [
     {
       "type": "vol",
       "titre": "Bruxelles → Essaouira",
       "details": "Aller-retour CRL → ESU, 5 janvier → 14 janvier, vols directs",
-      "prix": 46,
+      "prix": 52,
       "ancien_prix": 166,
       "devise": "€",
-      "constate": "12/12/2026",
+      "constate": "13/12/2026",
       "expire": "2027-01-04",
-      "lien": "https://www.aviasales.com/search/BRU0501ESU14011?t=FR17991618001799171400000220CRLESU17999487001799965200000215ESUCRL_6497d3dbea902bdd52f2997e6219514b_4154&search_date=07122026&expected_price_uuid=01a25013-a257-8030-a5fa-e37805b07ca7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LweuE3DKZqFsgPTcz4fi1A&expected_price_source=share&expected_price_currency=eur&expected_price=46&marker=359765"
-    },
-    {
-      "type": "vol",
-      "titre": "Bruxelles → Fès",
-      "details": "Aller-retour CRL → FEZ, 14 février → 19 février, vols directs",
-      "prix": 49,
-      "ancien_prix": 138,
-      "devise": "€",
-      "constate": "12/12/2026",
-      "expire": "2027-02-13",
-      "lien": "https://www.aviasales.com/search/BRU1402FEZ19021?t=FR18026385001802645700000180CRLFEZ18030519001803067200000195FEZCRL_69d2e41285b85d2b6cd08b8cd1e966b9_4388&search_date=11122026&expected_price_uuid=01a26516-ea0e-8030-a2f1-b41e86899f87&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Nmd2CUzzb-RTPSBXfwNkw&expected_price_source=share&expected_price_currency=eur&expected_price=49&marker=359765"
+      "lien": "https://www.aviasales.com/search/BRU0501ESU14011?t=FR17991618001799171400000220CRLESU17999487001799965200000215ESUCRL_6497d3dbea902bdd52f2997e6219514b_4647&search_date=12122026&expected_price_uuid=01a26c86-cd77-8030-a793-64fa1cdcc3d7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LweuE3DKZqFsgPTcz4fi1A&expected_price_source=share&expected_price_currency=eur&expected_price=52&marker=359765"
     },
     {
       "type": "vol",
@@ -30,20 +19,42 @@
       "prix": 61,
       "ancien_prix": 124,
       "devise": "€",
-      "constate": "12/12/2026",
+      "constate": "13/12/2026",
       "expire": "2027-01-08",
       "lien": "https://www.aviasales.com/search/LIL0901RAK30011?t=V717995104001799519700000215LILRAK18013365001801353300000220RAKLIL_c7624602a4f1c215238b4a98c4769442_5459&search_date=12122026&expected_price_uuid=01a26a2e-cbc1-8031-60fb-fbc2e257b984&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fCm-bHS_RiEPb-nBori-1w&expected_price_source=share&expected_price_currency=eur&expected_price=61&marker=359765"
     },
     {
       "type": "vol",
+      "titre": "Paris → Tanger",
+      "details": "Aller-retour BVA → TNG, 26 janvier → 31 janvier, vols directs",
+      "prix": 44,
+      "ancien_prix": 86,
+      "devise": "€",
+      "constate": "13/12/2026",
+      "expire": "2027-01-25",
+      "lien": "https://www.aviasales.com/search/PAR2601TNG31011?t=FR18009627001800969000000165BVATNG18013755001801388700000160TNGBVA_690c15e45d7e7f97bd95ec7b35043e78_3931&search_date=12122026&expected_price_uuid=01a26c84-f5a7-8030-2c15-2e892d37a779&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aT9sPcUXI1oO35B4jYu3Ew&expected_price_source=share&expected_price_currency=eur&expected_price=44&marker=359765"
+    },
+    {
+      "type": "vol",
+      "titre": "Bruxelles → Rabat",
+      "details": "Aller-retour CRL → RBA, 5 février → 7 février, escales : 1 à l’aller, 0 au retour",
+      "prix": 102,
+      "ancien_prix": 180,
+      "devise": "€",
+      "constate": "13/12/2026",
+      "expire": "2027-02-04",
+      "lien": "https://www.aviasales.com/search/BRU0502RBA07021?t=FR18018150001801842300000515CRLPSARBA18019794001801994400000190RBACRL_af09947b28936caa14688f569d1fe906_9118&search_date=09122026&expected_price_uuid=01a25cc7-b6db-8031-65cf-20d074ee1c3d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PQWG7iKhakBSY9xWEKoXoA&expected_price_source=share&expected_price_currency=eur&expected_price=102&marker=359765"
+    },
+    {
+      "type": "vol",
       "titre": "Paris → Marrakech",
-      "details": "Aller-retour BVA → RAK, 26 janvier → 4 février, vols directs",
-      "prix": 40,
+      "details": "Aller-retour BVA → RAK, 26 janvier → 2 février, vols directs",
+      "prix": 45,
       "ancien_prix": 70,
       "devise": "€",
-      "constate": "12/12/2026",
+      "constate": "13/12/2026",
       "expire": "2027-01-25",
-      "lien": "https://www.aviasales.com/search/PAR2601RAK04021?t=FR18009906001800999000000200BVARAK18017208001801736400000200RAKBVA_c4b77b06e46c4b5b65b3c6e8119560e9_3555&search_date=12122026&expected_price_uuid=01a26a07-5992-8031-6cf7-0391cb86af62&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=a2Tu8xBB6bxIM5OCQPmZxA&expected_price_source=share&expected_price_currency=eur&expected_price=40&marker=359765"
+      "lien": "https://www.aviasales.com/search/PAR2601RAK02021?t=FR18009906001800999000000200BVARAK18015480001801563600000200RAKBVA_d6036eb0779233ae3dfbd99770c48529_3974&search_date=11122026&expected_price_uuid=01a26707-2069-8030-2ffa-6bca05df77ab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=86F-HAzbJRVx0779GfYERQ&expected_price_source=share&expected_price_currency=eur&expected_price=45&marker=359765"
     },
     {
       "type": "vol",
@@ -52,20 +63,9 @@
       "prix": 64,
       "ancien_prix": 91,
       "devise": "€",
-      "constate": "12/12/2026",
+      "constate": "13/12/2026",
       "expire": "2027-01-14",
       "lien": "https://www.aviasales.com/search/MRS1501RBA22011?t=FR18000510001800056100000145MRSRBA18006417001800654300000150RBAMRS_8164b7bf21b2684a18560410cae8b63d_5748&search_date=06122026&expected_price_uuid=01a24c94-8539-8030-2c4a-700b60cafe01&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R3t-XKFNFvOGXQrasDwpZA&expected_price_source=share&expected_price_currency=eur&expected_price=64&marker=359765"
-    },
-    {
-      "type": "vol",
-      "titre": "Paris → Agadir",
-      "details": "Aller-retour BVA → AGA, 1 février → 8 février, vols directs",
-      "prix": 78,
-      "ancien_prix": 103,
-      "devise": "€",
-      "constate": "12/12/2026",
-      "expire": "2027-01-31",
-      "lien": "https://www.aviasales.com/search/PAR0102AGA08021?t=FR18014796001801488600000210BVAAGA18020664001802082900000215AGABVA_560cce50b929519dcbef71459002f436_7002&search_date=09122026&expected_price_uuid=01a258bb-9faf-8031-6f2b-b825103766c2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Kd9oz-L7sJfksGnnT1wMKA&expected_price_source=share&expected_price_currency=eur&expected_price=78&marker=359765"
     }
   ]
 }
