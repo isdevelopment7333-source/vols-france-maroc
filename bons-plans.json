@@ -1,5 +1,5 @@
 {
-  "maj": "21/12/2026",
+  "maj": "22/12/2026",
   "offres": [
     {
       "type": "vol",
@@ -8,31 +8,20 @@
       "prix": 49,
       "ancien_prix": 123,
       "devise": "€",
-      "constate": "21/12/2026",
+      "constate": "22/12/2026",
       "expire": "2027-02-13",
       "lien": "https://www.aviasales.com/search/BRU1402FEZ19021?t=FR18026385001802645700000180CRLFEZ18030519001803067200000195FEZCRL_69d2e41285b85d2b6cd08b8cd1e966b9_4318&search_date=18122026&expected_price_uuid=01a28a72-120b-8030-a7d4-0615d3049cae&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Nmd2CUzzb-RTPSBXfwNkw&expected_price_source=share&expected_price_currency=eur&expected_price=49&marker=359765"
     },
     {
       "type": "vol",
-      "titre": "Bruxelles → Agadir",
-      "details": "Aller-retour CRL → AGA, 12 février → 21 février, vols directs",
-      "prix": 41,
-      "ancien_prix": 90,
+      "titre": "Bruxelles → Marrakech",
+      "details": "Aller-retour CRL → RAK, 10 février → 18 février, vols directs",
+      "prix": 50,
+      "ancien_prix": 102,
       "devise": "€",
-      "constate": "21/12/2026",
-      "expire": "2027-02-11",
-      "lien": "https://www.aviasales.com/search/BRU1202AGA21021?t=FR18024144001802424300000225CRLAGA18031896001803207000000230AGACRL_9269d206ae39b81f780dc563a41b14b3_3666&search_date=17122026&expected_price_uuid=01a28380-7abb-8030-efec-7e4a7beb315d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dx92jVbF6MSvNO_mwpnbXg&expected_price_source=share&expected_price_currency=eur&expected_price=41&marker=359765"
-    },
-    {
-      "type": "vol",
-      "titre": "Lyon → Fès",
-      "details": "Aller-retour LYS → FEZ, 17 janvier → 24 janvier, vols directs",
-      "prix": 96,
-      "ancien_prix": 162,
-      "devise": "€",
-      "constate": "21/12/2026",
-      "expire": "2027-01-16",
-      "lien": "https://www.aviasales.com/search/LYS1701FEZ24011?t=TO18001650001800171000000160LYSFEZ18007785001800791700000160FEZLYS_63288334d95f9c8489fb90311c749029_8588&search_date=17122026&expected_price_uuid=01a28536-758e-8031-623c-c1332dc21445&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GPLViAjYGzxH5TEhK3MNtQ&expected_price_source=share&expected_price_currency=eur&expected_price=96&marker=359765"
+      "constate": "22/12/2026",
+      "expire": "2027-02-09",
+      "lien": "https://www.aviasales.com/search/BRU1002RAK18021?t=FR18022896001802298600000210CRLRAK18029709001802987400000215RAKCRL_047236c273f3fe14ac50b387e24b63df_4384&search_date=21122026&expected_price_uuid=01a29a25-688d-8030-644a-ac0792825bc7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bfJtZB3vm4tdE-YmvbpRfw&expected_price_source=share&expected_price_currency=eur&expected_price=50&marker=359765"
     },
     {
       "type": "vol",
@@ -41,9 +30,20 @@
       "prix": 44,
       "ancien_prix": 59,
       "devise": "€",
-      "constate": "21/12/2026",
+      "constate": "22/12/2026",
       "expire": "2027-01-31",
       "lien": "https://www.aviasales.com/search/MRS0102RBA07021?t=FR18014625001801467600000145MRSRBA18019881001802000700000150RBAMRS_d7b859e602a684e324d58a5cba178a61_3926&search_date=17122026&expected_price_uuid=01a2848c-c1d7-8040-6a23-dabe5262204e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RxuCC1_CP7DKTKpN-9KHpQ&expected_price_source=share&expected_price_currency=eur&expected_price=44&marker=359765"
+    },
+    {
+      "type": "vol",
+      "titre": "Paris → Rabat",
+      "details": "Aller-retour BVA → RBA, 22 janvier → 28 janvier, escales : 1 à l’aller, 0 au retour",
+      "prix": 75,
+      "ancien_prix": 99,
+      "devise": "€",
+      "constate": "22/12/2026",
+      "expire": "2027-01-21",
+      "lien": "https://www.aviasales.com/search/PAR2201RBA28011?t=FR18006372001800713400001330BVAMXPBGYRBA18011154001801129500000175RBABVA_35626e7845e31c5ff1f36b0e34d0cdc4_6652&search_date=18122026&expected_price_uuid=01a28692-81d5-8031-233b-811ff2eb72dd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pz1dGwbvCjrz1_A9S66dJQ&expected_price_source=share&expected_price_currency=eur&expected_price=75&marker=359765"
     },
     {
       "type": "vol",
@@ -52,20 +52,20 @@
       "prix": 75,
       "ancien_prix": 99,
       "devise": "€",
-      "constate": "21/12/2026",
+      "constate": "22/12/2026",
       "expire": "2027-01-30",
       "lien": "https://www.aviasales.com/search/GVA3101RAK08021?t=U218013752001801383300000195GVARAK18021108001802125800000190RAKGVA_f48ba1bb14ed2caa3cf83d0922acddbb_6719&search_date=17122026&expected_price_uuid=01a285cd-c45e-8031-63ca-da4820454e66&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u-FvPyVPzCZm647AcQ6lxg&expected_price_source=share&expected_price_currency=eur&expected_price=75&marker=359765"
     },
     {
       "type": "vol",
-      "titre": "Paris → Rabat",
-      "details": "Aller-retour BVA → RBA, 22 janvier → 28 janvier, escales : 1 à l’aller, 0 au retour",
-      "prix": 75,
-      "ancien_prix": 98,
+      "titre": "Lyon → Agadir",
+      "details": "Aller-retour LYS → AGA, 6 mars → 14 mars, escales : 1 à l’aller, 1 au retour",
+      "prix": 124,
+      "ancien_prix": 159,
       "devise": "€",
-      "constate": "21/12/2026",
-      "expire": "2027-01-21",
-      "lien": "https://www.aviasales.com/search/PAR2201RBA28011?t=FR18006372001800713400001330BVAMXPBGYRBA18011154001801129500000175RBABVA_35626e7845e31c5ff1f36b0e34d0cdc4_6652&search_date=18122026&expected_price_uuid=01a28692-81d5-8031-233b-811ff2eb72dd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pz1dGwbvCjrz1_A9S66dJQ&expected_price_source=share&expected_price_currency=eur&expected_price=75&marker=359765"
+      "constate": "22/12/2026",
+      "expire": "2027-03-05",
+      "lien": "https://www.aviasales.com/search/LYS0603AGA14031?t=U218043749001804417200000765LYSLGWLTNAGA18050103001805065500000860AGATFSLYS_5d3781edbf04f670cb37c9b5cc524124_10968&search_date=21122026&expected_price_uuid=01a299ec-62f8-8030-a9ae-17e11facd49d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iRExZZd4WNeBJ1HwijFqAA&expected_price_source=share&expected_price_currency=eur&expected_price=124&marker=359765"
     }
   ]
 }
