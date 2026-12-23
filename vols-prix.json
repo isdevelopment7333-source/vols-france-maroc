@@ -1,5 +1,5 @@
 {
-  "maj": "22/12/2026",
+  "maj": "23/12/2026",
   "prix": {
     "paris": {
       "marrakech": 64,
@@ -18,19 +18,19 @@
       "ouarzazate": 64
     },
     "marseille": {
-      "marrakech": 150,
+      "marrakech": 148,
       "fes": 88,
-      "rabat": 59,
+      "rabat": 64,
       "tanger": 60,
       "chefchaouen": 60,
-      "ait-ben-haddou": 150,
+      "ait-ben-haddou": 148,
       "ifrane": 88,
-      "toubkal-imlil-ourika": 150,
+      "toubkal-imlil-ourika": 148,
       "agadir": 172,
       "taghazout": 172,
-      "essaouira": 150,
+      "essaouira": 148,
       "marzouga": 88,
-      "ouarzazate": 150
+      "ouarzazate": 148
     },
     "lyon": {
       "marrakech": 74,
@@ -75,14 +75,14 @@
     "bruxelles": {
       "marrakech": 102,
       "fes": 123,
-      "rabat": 120,
-      "tanger": 53,
-      "chefchaouen": 53,
+      "rabat": 112,
+      "tanger": 130,
+      "chefchaouen": 123,
       "ait-ben-haddou": 102,
       "ifrane": 123,
       "toubkal-imlil-ourika": 102,
-      "agadir": 90,
-      "taghazout": 90,
+      "agadir": 92,
+      "taghazout": 92,
       "essaouira": 87,
       "dakhla": 222,
       "marzouga": 123,
@@ -99,15 +99,15 @@
       "ouarzazate": 99
     },
     "montreal": {
-      "marrakech": 570,
+      "marrakech": 560,
       "fes": 537,
       "chefchaouen": 537,
-      "ait-ben-haddou": 570,
+      "ait-ben-haddou": 560,
       "ifrane": 537,
-      "toubkal-imlil-ourika": 570,
-      "essaouira": 570,
+      "toubkal-imlil-ourika": 560,
+      "essaouira": 560,
       "marzouga": 537,
-      "ouarzazate": 570
+      "ouarzazate": 560
     }
   }
 }
