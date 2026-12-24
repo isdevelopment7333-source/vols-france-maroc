@@ -1,14 +1,14 @@
 {
-  "maj": "23/12/2026",
+  "maj": "24/12/2026",
   "offres": [
     {
       "type": "vol",
       "titre": "Bruxelles → Tanger",
       "details": "Aller-retour CRL → TNG, 13 février → 23 février, vols directs",
       "prix": 32,
-      "ancien_prix": 130,
+      "ancien_prix": 134,
       "devise": "€",
-      "constate": "23/12/2026",
+      "constate": "24/12/2026",
       "expire": "2027-02-12",
       "lien": "https://www.aviasales.com/search/BRU1302TNG23021?t=FR18025434001802550300000175CRLTNG18033654001803379800000180TNGCRL_ebb6d6fb78269607a9c8f39b0383c716_2869&search_date=21122026&expected_price_uuid=01a29999-d844-8031-2a8e-19d77f41d642&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=syf7GdC563rvi7sR79PpBg&expected_price_source=share&expected_price_currency=eur&expected_price=32&marker=359765"
     },
@@ -17,11 +17,11 @@
       "titre": "Bruxelles → Fès",
       "details": "Aller-retour CRL → FEZ, 14 février → 19 février, vols directs",
       "prix": 49,
-      "ancien_prix": 123,
+      "ancien_prix": 170,
       "devise": "€",
-      "constate": "23/12/2026",
+      "constate": "24/12/2026",
       "expire": "2027-02-13",
-      "lien": "https://www.aviasales.com/search/BRU1402FEZ19021?t=FR18026385001802645700000180CRLFEZ18030519001803067200000195FEZCRL_69d2e41285b85d2b6cd08b8cd1e966b9_4318&search_date=18122026&expected_price_uuid=01a28a72-120b-8030-a7d4-0615d3049cae&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Nmd2CUzzb-RTPSBXfwNkw&expected_price_source=share&expected_price_currency=eur&expected_price=49&marker=359765"
+      "lien": "https://www.aviasales.com/search/BRU1402FEZ19021?t=FR18026385001802645700000180CRLFEZ18030519001803067200000195FEZCRL_69d2e41285b85d2b6cd08b8cd1e966b9_4310&search_date=23122026&expected_price_uuid=01a2a3e6-d6a2-8030-a116-db0e7d3c7216&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Nmd2CUzzb-RTPSBXfwNkw&expected_price_source=share&expected_price_currency=eur&expected_price=49&marker=359765"
     },
     {
       "type": "vol",
@@ -30,9 +30,20 @@
       "prix": 63,
       "ancien_prix": 148,
       "devise": "€",
-      "constate": "23/12/2026",
+      "constate": "24/12/2026",
       "expire": "2027-01-17",
       "lien": "https://www.aviasales.com/search/MRS1801RAK21011?t=FR18002775001800284100000170MRSRAK18005619001800575700000170RAKMRS_43178f56d5dcb423fb161e609c0729ec_5603&search_date=19122026&expected_price_uuid=01a28f6b-5d6a-8030-6dea-0bbe0b079042&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LuGEAwHg2YVlG28u_jZDQw&expected_price_source=share&expected_price_currency=eur&expected_price=63&marker=359765"
+    },
+    {
+      "type": "vol",
+      "titre": "Marseille → Agadir",
+      "details": "Aller-retour MRS → AGA, 17 janvier → 31 janvier, vols directs",
+      "prix": 61,
+      "ancien_prix": 137,
+      "devise": "€",
+      "constate": "24/12/2026",
+      "expire": "2027-01-16",
+      "lien": "https://www.aviasales.com/search/MRS1701AGA31011?t=FR18002043001800211500000180MRSAGA18014226001801437300000185AGAMRS_af05772e5b7ef7f24133a1cd3468d48f_5455&search_date=17122026&expected_price_uuid=01a2862a-6010-8040-2663-00e4d598558f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=biKKHTGvv-TftT8QveeqJQ&expected_price_source=share&expected_price_currency=eur&expected_price=61&marker=359765"
     },
     {
       "type": "vol",
@@ -41,31 +52,20 @@
       "prix": 43,
       "ancien_prix": 71,
       "devise": "€",
-      "constate": "23/12/2026",
+      "constate": "24/12/2026",
       "expire": "2027-01-07",
       "lien": "https://www.aviasales.com/search/PAR0801FEZ15011?t=FR17994039001799410500000170BVAFEZ17999928001800007200000180FEZBVA_684637e45cc62a006218dbfaedc05ea2_3793&search_date=22122026&expected_price_uuid=01a29e08-4252-8030-254d-90594ab424cb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y9zL2VUdAbLM5asnzlGYaA&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=359765"
     },
     {
       "type": "vol",
-      "titre": "Marseille → Rabat",
-      "details": "Aller-retour MRS → RBA, 1 février → 7 février, vols directs",
-      "prix": 44,
-      "ancien_prix": 64,
+      "titre": "Paris → Marrakech",
+      "details": "Aller-retour BVA → RAK, 16 janvier → 19 janvier, vols directs",
+      "prix": 53,
+      "ancien_prix": 82,
       "devise": "€",
-      "constate": "23/12/2026",
-      "expire": "2027-01-31",
-      "lien": "https://www.aviasales.com/search/MRS0102RBA07021?t=FR18014625001801467600000145MRSRBA18019881001802000700000150RBAMRS_d7b859e602a684e324d58a5cba178a61_3926&search_date=17122026&expected_price_uuid=01a2848c-c1d7-8040-6a23-dabe5262204e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RxuCC1_CP7DKTKpN-9KHpQ&expected_price_source=share&expected_price_currency=eur&expected_price=44&marker=359765"
-    },
-    {
-      "type": "vol",
-      "titre": "Paris → Rabat",
-      "details": "Aller-retour BVA → RBA, 22 janvier → 28 janvier, escales : 1 à l’aller, 0 au retour",
-      "prix": 75,
-      "ancien_prix": 99,
-      "devise": "€",
-      "constate": "23/12/2026",
-      "expire": "2027-01-21",
-      "lien": "https://www.aviasales.com/search/PAR2201RBA28011?t=FR18006372001800713400001330BVAMXPBGYRBA18011154001801129500000175RBABVA_35626e7845e31c5ff1f36b0e34d0cdc4_6652&search_date=18122026&expected_price_uuid=01a28692-81d5-8031-233b-811ff2eb72dd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pz1dGwbvCjrz1_A9S66dJQ&expected_price_source=share&expected_price_currency=eur&expected_price=75&marker=359765"
+      "constate": "24/12/2026",
+      "expire": "2027-01-15",
+      "lien": "https://www.aviasales.com/search/PAR1601RAK19011?t=FR18001326001800141000000200BVARAK18003384001800354000000200RAKBVA_0059132387805403c6ac35b85496e867_4712&search_date=21122026&expected_price_uuid=01a29ae5-5068-8030-2eb1-2b6398ae153b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Un28bgixeDkjpkej6Yu79g&expected_price_source=share&expected_price_currency=eur&expected_price=53&marker=359765"
     }
   ]
 }
